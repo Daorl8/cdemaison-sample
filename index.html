@@ -44,7 +44,7 @@
 @font-face{ font-family:"CM Fat"; font-style:normal; font-weight:400; font-display:swap; src:url("cm-ssurround-v02.woff2") format("woff2"); }
 @font-face{ font-family:"CM Sans"; font-style:normal; font-weight:400 700; font-display:swap; src:url("cm-pretendard-v02.woff2") format("woff2"); }
 
-/* 씨더메종 · "Heart Sticker" (v0.2 심플) — 요청 「하트핑크로고처럼 심플키치무드」 · 크림 ↔ 흰색 섹션 · 도트는 첫 화면만 · 핑크와 하트는 로고 + 묶음 버튼에만 · 버튼은 와인(ink) · 한 화면에 주인공 하나 · 그림자/그라데이션 없음 · 모서리 직각 */
+/* 씨더메종 · "Heart Sticker" (v0.2 심플) — 요청 「하트핑크로고처럼 심플키치무드」 · 크림 ↔ 흰색 섹션 · 도트는 첫 화면 · 이름 이야기만 · 핑크와 하트는 로고 + 묶음 버튼에만 · 버튼은 와인(ink) · 한 화면에 주인공 하나 · 그림자/그라데이션 없음 · 모서리 직각 */
 :root{
   --cream:#F6EFDF;       /* 로고 바탕 실측 */
   --white:#FFFFFF;
@@ -99,8 +99,8 @@ section[id]{ scroll-margin-top:var(--head); }
 /* 히어로 */
 .hero .wrap{ padding-top:clamp(28px,5vw,56px); padding-bottom:clamp(64px,9vw,112px); }
 .hero .txt{ text-align:center; }
-/* 도트는 첫 화면에만: 로고 핑크 16% · 지름 5px · 72px 간격 엇갈림 */
-.hero{ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72'%3E%3Cg fill='%23F3879E' fill-opacity='.16'%3E%3Ccircle cx='18' cy='18' r='2.5'/%3E%3Ccircle cx='54' cy='54' r='2.5'/%3E%3C/g%3E%3C/svg%3E") center top; }
+/* 도트는 첫 화면과 이름 이야기에만: 로고 핑크 16% · 지름 5px · 72px 간격 엇갈림 */
+.hero, .story{ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72'%3E%3Cg fill='%23F3879E' fill-opacity='.16'%3E%3Ccircle cx='18' cy='18' r='2.5'/%3E%3Ccircle cx='54' cy='54' r='2.5'/%3E%3C/g%3E%3C/svg%3E") center top; }
 .hero .heart{ width:min(74vw,330px); margin:0 auto; color:var(--pink); overflow:visible; }
 .hero h1{ margin-top:28px; font-size:clamp(1.15rem,2.4vw,1.4rem); font-weight:600; line-height:1.5; letter-spacing:-.02em; }
 .hero .btns{ margin-top:24px; justify-content:center; }
