@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>씨더메종 C DE MAISON | 목동 · 신월동 · 신정동 주문제작 케이크</title>
+<meta name="description" content="드라마에 나온 예쁜 케이크샵 씨더메종. 서울 양천구 레터링케이크 · 주문제작케이크 · 수제케이크. 케이크를 고르고 바로 주문서로, 무인픽업 가능." />
+<link rel="canonical" href="https://cdemaison-sample.lgt3232.workers.dev/" />
+<meta name="theme-color" content="#F6EFDF" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:site_name" content="씨더메종 C DE MAISON" />
+<meta property="og:title" content="씨더메종 C DE MAISON | 드라마에 나온 예쁜 케이크샵" />
+<meta property="og:description" content="목동 · 신월동 · 신정동 주문제작 케이크 · 케이크를 고르고 바로 주문서로" />
+<meta property="og:url" content="https://cdemaison-sample.lgt3232.workers.dev/" />
+<meta property="og:image" content="https://cdemaison-sample.lgt3232.workers.dev/og-cm.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="favicon-cm.png" type="image/png" />
+<!-- 시안 도메인 = cdemaison-sample.lgt3232.workers.dev. 고객 인계 시 grep lgt3232 → canonical·og:url·og:image·JSON-LD url/image 치환 -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Bakery",
+  "name": "씨더메종",
+  "alternateName": "C DE MAISON",
+  "url": "https://cdemaison-sample.lgt3232.workers.dev/",
+  "image": "https://cdemaison-sample.lgt3232.workers.dev/og-cm.jpg",
+  "telephone": "+82-507-1429-8965",
+  "address": { "@type": "PostalAddress", "streetAddress": "남부순환로83길 17 1단지상가 5호실", "addressLocality": "양천구", "addressRegion": "서울", "addressCountry": "KR" },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "18:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "12:00" }
+  ],
+  "sameAs": ["https://www.instagram.com/c.de.maison/", "https://blog.naver.com/gangjamae", "https://map.naver.com/p/entry/place/1534589671"]
+}
+</script>
+<link rel="preload" as="font" type="font/woff2" href="cm-ssurround-v01.woff2" crossorigin />
+<link rel="preload" as="font" type="font/woff2" href="cm-pretendard-v01.woff2" crossorigin />
+<script>document.documentElement.className+=' js';</script>
+<style>
+/* 제목 글꼴: 카페24(주)이 제공한 카페24 써라운드 · SIL OFL 1.1 · https://fonts.cafe24.com */
+@font-face{ font-family:"CM Fat"; font-style:normal; font-weight:400; font-display:swap; src:url("cm-ssurround-v01.woff2") format("woff2"); }
+@font-face{ font-family:"CM Sans"; font-style:normal; font-weight:400 700; font-display:swap; src:url("cm-pretendard-v01.woff2") format("woff2"); }
+
+/* 씨더메종 · "Heart Sticker" (v0.1) — 요청 「하트핑크로고처럼 심플키치무드」 · 크림 + 로고 핑크 + 글자색 하나 · 키치 요소는 하트 하나 · 그림자/그라데이션 없음 · 모서리 직각 */
+:root{
+  --cream:#F6EFDF;       /* 로고 바탕 실측 */
+  --white:#FFFFFF;
+  --pink:#F3879E;        /* 로고 핑크 실측 · 큰 글자/장식/버튼 바탕(글자는 ink) */
+  --ink:#4A2A31;         /* 글자 · 크림 위 10.9:1 · 핑크 위 5.2:1 */
+  --soft:#75565C;        /* 보조 글자 · 크림 위 5.6:1 */
+  --line:#F3C3CC;
+  --fat:"CM Fat","CM Sans",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --sans:"CM Sans",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --gut:clamp(20px,5vw,56px);
+  --head:68px;
+}
+*,*::before,*::after{ box-sizing:border-box; }
+html{ -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+body{ margin:0; background:var(--cream); color:var(--ink); font-family:var(--sans); font-size:16px; line-height:1.75; word-break:keep-all; overflow-wrap:break-word; -webkit-font-smoothing:antialiased; }
+img{ display:block; max-width:100%; height:auto; }
+svg{ display:block; }
+a{ color:inherit; text-decoration:none; }
+button{ font:inherit; color:inherit; background:none; border:0; padding:0; cursor:pointer; }
+h1,h2,h3,p,ul,ol,dl,dd,figure{ margin:0; }
+ul,ol{ padding:0; list-style:none; }
+:focus-visible{ outline:2px solid var(--ink); outline-offset:3px; }
+.nw{ white-space:nowrap; }
+.wrap{ width:100%; max-width:1120px; margin:0 auto; padding:0 var(--gut); }
+.skip{ position:absolute; left:-9999px; top:8px; background:var(--ink); color:var(--white); padding:8px 12px; z-index:300; }
+.skip:focus{ left:8px; }
+section[id]{ scroll-margin-top:var(--head); }
+
+.btn{ display:inline-flex; align-items:center; justify-content:center; min-height:50px; padding:.5em 1.7em; border:1.5px solid var(--pink); border-radius:0; font-size:.98rem; font-weight:700; color:var(--ink); transition:background-color .2s, border-color .2s, color .2s; }
+.btn.main{ background:var(--pink); }
+@media (hover:hover){ .btn:hover{ background:var(--ink); border-color:var(--ink); color:var(--white); } }
+.btns{ display:flex; flex-wrap:wrap; gap:10px; }
+
+/* 헤더 */
+.site-head{ position:sticky; top:0; z-index:50; background:var(--cream); border-bottom:1px solid var(--line); }
+.site-head .wrap{ display:flex; align-items:center; justify-content:space-between; gap:16px; min-height:68px; }
+.logo{ display:inline-flex; align-items:center; gap:10px; }
+.logo svg{ width:44px; height:auto; color:var(--pink); }
+.logo b{ font-size:1rem; font-weight:700; white-space:nowrap; }
+.nav{ display:flex; align-items:center; gap:28px; font-size:.94rem; font-weight:600; }
+.nav a{ white-space:nowrap; }
+@media (hover:hover){ .nav a:not(.btn):hover{ text-decoration:underline; text-decoration-color:var(--pink); text-decoration-thickness:2px; text-underline-offset:6px; } }
+.nav .btn{ min-height:42px; padding:.3em 1.3em; font-size:.9rem; }
+.snav{ display:flex; justify-content:space-between; gap:12px; padding:0 var(--gut) 11px; font-size:.88rem; font-weight:600; }
+.snav a{ white-space:nowrap; }
+
+/* 공통 */
+.sec{ padding:clamp(72px,10vw,132px) 0; }
+.sec.white{ background:var(--white); }
+.h2{ font-family:var(--fat); font-weight:400; font-size:clamp(1.7rem,4.2vw,2.5rem); line-height:1.35; letter-spacing:-.02em; }
+.lead{ margin-top:12px; font-size:1.02rem; color:var(--soft); }
+
+/* 히어로 */
+.hero .wrap{ display:grid; gap:36px; padding-top:clamp(32px,5vw,64px); padding-bottom:clamp(64px,8vw,104px); }
+.hero .txt{ text-align:center; }
+.hero .heart{ width:min(68vw,290px); margin:0 auto; color:var(--pink); overflow:visible; }
+.hero h1{ margin-top:24px; font-size:clamp(1.3rem,3.2vw,1.7rem); font-weight:700; line-height:1.45; letter-spacing:-.02em; }
+.hero .sub{ margin-top:6px; color:var(--soft); }
+.hero .btns{ margin-top:24px; justify-content:center; }
+.hero figure img{ width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:0; }
+.hero figure{ max-width:480px; margin:0 auto; width:100%; }
+/* 로고 세 조각이 모여 하트 — 한 번만 */
+.js .hero .p-c{ animation:pc .9s cubic-bezier(.2,.8,.2,1) .15s both; }
+.js .hero .p-de{ animation:pd .9s cubic-bezier(.2,.8,.2,1) .4s both; }
+.js .hero .p-m{ animation:pm .9s cubic-bezier(.2,.8,.2,1) .65s both; }
+@keyframes pc{ from{ opacity:0; transform:translate(-70px,-20px) rotate(-10deg); } to{ opacity:1; transform:none; } }
+@keyframes pd{ from{ opacity:0; transform:translate(70px,-20px) rotate(10deg); } to{ opacity:1; transform:none; } }
+@keyframes pm{ from{ opacity:0; transform:translate(0,70px); } to{ opacity:1; transform:none; } }
+
+/* 케이크 고르기 */
+.groups{ margin-top:clamp(28px,4vw,44px); display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:6px; max-width:620px; }
+.groups button{ display:grid; justify-items:center; align-content:start; gap:6px; padding:8px 2px; font-size:.92rem; font-weight:600; line-height:1.35; color:var(--soft); }
+.groups svg{ width:clamp(52px,13vw,76px); height:auto; }
+.groups .hb{ fill:var(--white); stroke:var(--pink); stroke-width:2; transition:fill .25s; }
+.groups .hg{ fill:none; stroke:var(--pink); stroke-width:3; stroke-linecap:round; transition:stroke .25s; }
+.groups [aria-pressed="true"]{ color:var(--ink); font-weight:700; }
+.groups [aria-pressed="true"] .hb{ fill:var(--pink); }
+.groups [aria-pressed="true"] .hg{ stroke:var(--white); }
+@media (hover:hover){ .groups button:hover{ color:var(--ink); } }
+.names{ margin-top:18px; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+.names ul{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); }
+.names ul[hidden]{ display:none; }
+.names button{ width:100%; min-height:48px; padding:8px 4px; font-size:.95rem; font-weight:500; line-height:1.35; color:var(--soft); text-align:center; }
+.names button span{ padding-bottom:3px; border-bottom:2px solid transparent; }
+.names [aria-pressed="true"]{ font-weight:700; color:var(--ink); }
+.names [aria-pressed="true"] span{ border-color:var(--pink); }
+@media (hover:hover){ .names button:hover{ color:var(--ink); } }
+.cake{ margin-top:28px; display:grid; gap:24px; }
+.cake + .cake{ margin-top:64px; }
+.js .cake + .cake{ margin-top:28px; }
+.js .cake[hidden]{ display:none; }
+.cake img{ width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:0; }
+.cake .stk{ display:grid; place-items:center; aspect-ratio:4/5; border:1.5px solid var(--line); border-radius:0; background:var(--cream); }
+.cake .stk div{ position:relative; width:64%; }
+.cake .stk svg{ width:100%; height:auto; }
+.cake .stk b{ position:absolute; left:0; right:0; top:42%; transform:translateY(-50%); text-align:center; font-family:var(--fat); font-weight:400; font-size:clamp(1.3rem,5vw,1.8rem); line-height:1.25; color:var(--ink); }
+.cake h3{ font-family:var(--fat); font-weight:400; font-size:clamp(1.4rem,3.2vw,1.9rem); line-height:1.4; letter-spacing:-.02em; }
+.cake .desc{ margin-top:10px; font-size:1.06rem; font-weight:600; line-height:1.7; }
+.cake .notes{ margin-top:20px; border-top:1px solid var(--line); }
+.cake .notes li{ padding:12px 0; border-bottom:1px solid var(--line); font-size:.95rem; line-height:1.7; color:var(--soft); }
+.cake .btns{ margin-top:24px; }
+.turn{ margin-top:28px; display:flex; align-items:center; justify-content:center; gap:18px; }
+.turn button{ display:grid; place-items:center; width:48px; height:48px; border:1.5px solid var(--pink); border-radius:0; }
+.turn svg{ width:20px; height:20px; }
+.turn .prev svg{ transform:rotate(180deg); }
+.turn output{ min-width:4.5em; text-align:center; font-weight:600; font-variant-numeric:tabular-nums; }
+html:not(.js) .groups, html:not(.js) .names, html:not(.js) .turn{ display:none; }
+
+/* 이름 이야기 */
+.name-g{ display:grid; gap:36px; }
+.story .heart{ width:min(74vw,400px); margin:0 auto; color:var(--pink); }
+.story .heart use{ transition:opacity .5s ease; }
+.story .heart[data-on="c"] use:not(.p-c), .story .heart[data-on="de"] use:not(.p-de), .story .heart[data-on="m"] use:not(.p-m){ opacity:.22; }
+.mean{ margin-top:26px; border-top:1px solid var(--line); }
+.mean li{ border-bottom:1px solid var(--line); }
+.mean button{ display:grid; grid-template-columns:minmax(0,8.2rem) minmax(0,1fr); align-items:center; gap:12px; width:100%; min-height:72px; padding:10px 0; text-align:left; }
+.mean b{ font-family:var(--fat); font-weight:400; font-size:1.45rem; line-height:1.2; }
+.mean button span{ font-weight:600; }
+.story .say{ margin-top:26px; font-size:1.06rem; font-weight:600; line-height:1.8; }
+.prof{ margin-top:clamp(48px,7vw,80px); padding-top:28px; border-top:1px solid var(--line); display:grid; gap:14px; }
+.prof h3{ font-size:1rem; font-weight:700; }
+.prof ul{ display:grid; gap:4px 32px; color:var(--soft); font-size:.95rem; }
+
+/* 주문과 픽업 */
+.steps{ margin-top:clamp(28px,4vw,44px); display:grid; gap:0; border-top:1px solid var(--line); }
+.steps li{ display:grid; grid-template-columns:44px minmax(0,1fr); gap:14px; align-items:start; padding:20px 0; border-bottom:1px solid var(--line); }
+.steps .n{ position:relative; width:44px; }
+.steps .n svg{ width:44px; height:auto; }
+.steps .n b{ position:absolute; left:0; right:0; top:6px; text-align:center; font-size:.95rem; font-weight:700; line-height:1.4; }
+.steps h3{ font-size:1.05rem; font-weight:700; }
+.steps p{ margin-top:4px; font-size:.95rem; color:var(--soft); }
+.pick{ margin-top:clamp(44px,6vw,72px); display:grid; gap:32px; }
+.pick h3{ font-size:1.1rem; font-weight:700; }
+.rows{ margin-top:12px; border-top:1px solid var(--line); }
+.rows > div{ display:grid; grid-template-columns:76px minmax(0,1fr); gap:12px; padding:13px 0; border-bottom:1px solid var(--line); font-size:.96rem; }
+.rows dt{ font-weight:700; }
+.rows dd small{ display:block; font-size:.9rem; color:var(--soft); }
+.rows dd a{ text-decoration:underline; text-decoration-color:var(--pink); text-decoration-thickness:2px; text-underline-offset:4px; }
+.care{ margin-top:12px; border-top:1px solid var(--line); }
+.care li{ padding:13px 0; border-bottom:1px solid var(--line); font-size:.95rem; color:var(--soft); }
+
+/* 오시는 길 */
+.visit .grid{ margin-top:clamp(20px,3vw,32px); display:grid; gap:28px; }
+.visit .btns{ margin-top:22px; }
+.mapframe{ display:block; width:100%; height:360px; border:0; border-radius:0; background:var(--white); }
+
+/* 푸터 · 하단 바 */
+.site-foot{ background:var(--pink); padding:56px 0 calc(100px + env(safe-area-inset-bottom)); font-size:.92rem; text-align:center; }
+.site-foot svg{ width:120px; height:auto; margin:0 auto; color:var(--cream); }
+.site-foot p{ margin-top:14px; }
+.site-foot .links{ display:flex; flex-wrap:wrap; justify-content:center; gap:6px 18px; font-weight:600; }
+.site-foot .links a{ padding:4px 0; text-decoration:underline; text-underline-offset:4px; }
+.quick{ position:fixed; left:0; right:0; bottom:0; z-index:60; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); background:var(--white); border-top:1px solid var(--line); padding-bottom:env(safe-area-inset-bottom); }
+.quick a{ padding:16px 4px; text-align:center; font-size:.92rem; font-weight:700; }
+.quick a:first-child{ background:var(--pink); }
+.quick a:last-child{ border-left:1px solid var(--line); }
+.quick :focus-visible{ outline-offset:-4px; }
+
+/* 나타나기 */
+.js .reveal{ opacity:0; transform:translateY(14px); transition:opacity .6s ease, transform .6s ease; }
+.js .reveal.is-in{ opacity:1; transform:none; }
+
+@media (min-width:640px){
+  .names ul{ grid-template-columns:repeat(4,minmax(0,1fr)); }
+  .prof ul{ grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media (min-width:900px){
+  .snav, .quick{ display:none; }
+  .site-foot{ padding-bottom:56px; }
+  .hero .wrap{ grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:64px; align-items:center; }
+  .hero .heart{ width:min(100%,400px); }
+  .hero figure{ max-width:min(480px,calc((100vh - 170px)*.8)); min-width:320px; margin:0 0 0 auto; }
+  .groups{ margin-left:auto; margin-right:auto; }
+  .cakes .top{ text-align:center; }
+  .cake{ margin-top:40px; grid-template-columns:minmax(0,5fr) minmax(0,6fr); gap:56px; align-items:center; max-width:960px; margin-left:auto; margin-right:auto; }
+  .js .cake + .cake{ margin-top:40px; }
+  .name-g{ grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:72px; align-items:center; }
+  .prof{ grid-template-columns:minmax(0,1fr) minmax(0,3fr); }
+  .steps{ grid-template-columns:repeat(3,minmax(0,1fr)); gap:32px; border-top:0; }
+  .steps li{ border-top:1px solid var(--line); border-bottom:0; }
+  .pick{ grid-template-columns:repeat(2,minmax(0,1fr)); gap:56px; }
+  .visit .grid{ grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:48px; align-items:center; }
+  .mapframe{ height:440px; }
+}
+@media (max-width:899.98px){
+  :root{ --head:106px; }
+  .site-head .wrap{ min-height:64px; }
+  .nav a:not(.btn){ display:none; }
+}
+@media (max-width:899.98px) and (max-height:700px){ .hero .wrap{ padding-top:20px; } .hero .heart{ width:min(56vw,210px); } .hero h1{ margin-top:16px; } .hero .btns{ margin-top:16px; } }
+@media (max-width:359.98px){ .snav{ gap:8px; font-size:.84rem; } .groups button{ font-size:.84rem; } .btn{ padding:.5em 1.3em; } .mean button{ grid-template-columns:minmax(0,7.4rem) minmax(0,1fr); } .mean b{ font-size:1.3rem; } }
+@media (max-width:899.98px) and (max-height:500px){ .hero .wrap{ padding-top:12px; gap:28px; } .hero .heart{ width:112px; } .hero h1{ margin-top:8px; font-size:1.2rem; } .hero .sub{ margin-top:0; } .hero .btns{ margin-top:10px; } }
+@media (max-height:500px){ .snav{ display:none; } :root{ --head:68px; } }
+@media print{ .js .reveal{ opacity:1; transform:none; } .quick, .site-head{ display:none; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs><path id="lp-c" d="M188.0 334.0C171.6 333.1 153.3 331.3 139.0 329.0C132.7 328.0 120.7 325.6 118.8 325.0C117.9 324.8 115.7 324.2 113.8 323.8C106.7 322.1 96.6 319.1 95.8 318.4C95.5 318.2 94.9 318.0 94.5 318.0C91.0 318.0 63.6 304.5 58.9 300.5C58.5 300.2 56.6 298.7 54.5 297.2C34.7 282.6 20.9 261.3 16.0 237.8C12.2 219.8 13.0 195.3 18.0 171.5C20.6 158.9 31.2 133.6 40.5 117.5C45.1 109.5 54.6 95.6 56.5 94.0C56.7 93.9 58.2 92.1 60.0 90.0C61.7 87.9 63.3 86.1 63.5 86.0C63.6 85.9 65.2 84.1 67.0 82.0C70.8 77.6 79.9 68.6 84.1 64.9C85.8 63.4 87.4 62.0 87.7 61.7C92.2 57.7 107.8 46.3 112.4 43.7C113.4 43.2 115.2 42.1 116.4 41.4C117.5 40.6 118.6 40.0 118.7 40.0C118.9 40.0 120.0 39.4 121.1 38.7C123.7 37.1 134.7 31.6 138.5 30.0C140.0 29.4 142.0 28.6 142.9 28.2C147.8 26.0 159.0 22.3 165.8 20.7C185.6 15.8 194.2 14.8 215.5 14.8C233.8 14.8 240.5 15.5 257.5 19.1C265.8 20.8 281.3 25.7 288.2 28.8C289.1 29.1 290.9 29.9 292.2 30.4C301.4 34.0 317.1 43.0 324.5 48.9C340.9 62.0 348.3 70.7 354.8 84.2C358.8 92.7 359.1 93.7 361.7 103.8C365.7 119.6 360.4 139.6 348.6 152.6C347.3 154.0 345.7 155.8 345.2 156.4C343.9 158.0 336.5 163.9 332.2 166.6C325.3 171.1 316.5 174.7 306.0 177.5C302.2 178.5 294.6 178.8 290.5 178.2C287.1 177.6 285.9 177.4 282.0 176.2C277.8 174.9 271.4 171.1 267.1 167.3C263.3 163.9 258.0 154.9 258.0 151.8C258.0 151.1 257.8 150.4 257.5 150.2C256.5 149.6 257.0 139.8 258.5 130.5C262.2 108.5 257.3 94.3 242.8 85.3C231.6 78.3 211.7 77.5 194.2 83.2C188.7 85.1 180.0 89.0 176.3 91.4C174.3 92.7 173.5 93.2 171.0 94.6C165.7 97.5 155.3 106.8 149.5 113.7C144.5 119.6 134.0 137.8 134.0 140.5C134.0 140.8 133.8 141.4 133.5 141.9C131.8 145.0 128.3 159.6 127.5 166.5C127.2 169.4 126.7 172.4 126.5 173.3C125.8 175.6 125.7 201.1 126.4 206.0C128.9 223.2 133.7 237.2 140.0 245.4C141.1 246.8 142.0 248.2 142.0 248.5C142.0 249.4 153.9 260.9 157.0 263.0C169.1 271.1 178.7 274.7 194.5 277.3C200.0 278.1 222.7 278.3 226.1 277.5C227.3 277.2 229.8 276.7 231.8 276.3C237.4 275.1 239.3 274.6 243.4 273.0C259.9 266.5 271.9 256.4 282.8 239.7C283.9 238.1 285.0 236.4 285.4 236.1C285.7 235.7 286.9 234.1 288.1 232.4C296.1 220.5 306.4 214.3 319.1 213.6C334.6 212.7 344.7 216.2 352.7 225.1C358.2 231.1 361.8 242.3 360.5 249.1C360.2 250.3 360.0 252.1 360.0 253.0C360.0 254.6 359.6 256.0 357.5 263.0C356.2 266.9 350.8 276.0 346.5 281.3C334.3 296.4 312.9 311.7 292.8 319.6C291.4 320.1 289.6 320.9 288.8 321.2C286.4 322.3 282.6 323.5 271.2 326.9C269.3 327.5 265.4 328.4 262.5 329.0C259.6 329.5 256.2 330.2 255.0 330.5C251.6 331.2 240.5 332.8 233.8 333.5C227.5 334.2 198.0 334.5 188.0 334.0Z"/><path id="lp-de" d="M431.8 335.5C429.0 335.2 425.4 334.8 423.7 334.5C422.0 334.2 419.9 334.0 418.9 334.0C416.1 334.0 406.6 331.1 402.2 329.0C394.3 325.1 386.0 315.9 386.0 311.1C386.0 310.6 385.8 310.0 385.5 309.7C384.5 308.7 384.3 300.9 385.3 295.7C386.3 290.1 387.7 286.9 393.7 276.5C403.6 259.5 408.2 245.1 410.1 224.2C411.2 213.2 410.8 179.4 409.5 168.8C407.8 155.7 406.7 150.7 402.5 138.3C396.9 121.9 396.7 114.3 401.6 104.2C405.5 96.1 414.5 87.1 440.1 65.7C445.1 61.4 465.3 47.0 466.2 47.0C466.3 47.0 467.8 46.1 469.6 45.1C473.1 42.9 487.0 35.9 492.0 33.8C493.8 33.0 496.4 31.8 497.9 31.2C499.3 30.5 500.7 30.0 500.8 30.0C501.0 30.0 503.5 29.1 506.4 28.1C513.6 25.5 523.1 22.5 526.5 21.8C527.2 21.7 529.1 21.2 530.8 20.8C535.2 19.7 553.5 16.5 555.2 16.6C555.8 16.6 558.4 16.4 561.0 16.2C568.1 15.6 592.2 15.8 596.5 16.5C600.9 17.2 602.9 17.5 611.8 19.3C619.6 20.8 624.5 22.0 631.2 24.0C636.0 25.5 638.4 26.3 640.8 27.2C649.1 30.3 652.7 31.8 656.0 33.4C658.1 34.3 660.6 35.6 661.8 36.1C665.7 37.9 674.1 42.5 675.0 43.2C675.4 43.6 676.0 44.0 676.3 44.0C677.3 44.1 692.7 55.3 700.0 61.3C706.7 66.7 719.0 78.9 721.4 82.3C726.7 90.1 728.1 92.3 730.4 96.8C735.1 106.0 737.2 114.3 737.2 122.5C737.1 126.7 736.8 128.5 735.2 133.9C733.7 138.9 728.8 145.7 724.4 148.7C717.4 153.4 708.3 155.5 692.8 156.0C682.8 156.2 681.6 156.4 679.8 157.3C673.7 160.6 669.2 168.6 668.3 177.8C667.9 181.1 668.9 183.8 671.2 185.9C674.2 188.7 684.2 187.5 691.0 183.4C709.5 172.5 723.2 189.5 716.0 214.2C713.6 222.3 708.3 228.8 702.7 230.4C698.9 231.5 696.8 231.1 689.9 228.1C684.9 225.9 671.1 225.4 669.0 227.3C666.7 229.3 664.0 237.4 664.0 242.3C664.0 245.9 664.9 254.4 665.5 256.0C665.7 256.7 666.2 258.3 666.6 259.6C668.1 265.1 674.4 269.0 681.8 269.0C701.1 268.9 717.9 256.9 728.9 235.2C730.6 231.9 732.8 228.3 733.8 227.1C735.9 224.6 741.2 221.0 742.7 221.0C743.3 221.0 744.1 220.7 744.4 220.4C745.1 219.7 754.5 219.5 757.5 220.1C760.1 220.7 765.0 225.3 766.6 228.6C775.0 246.0 770.6 280.3 758.1 295.2C750.1 304.9 734.2 310.9 708.5 314.0C706.7 314.2 703.6 314.7 701.5 315.0C699.4 315.3 696.3 315.8 694.5 316.0C692.7 316.3 689.7 316.7 687.8 317.0C685.8 317.3 682.2 317.7 679.8 318.0C677.3 318.3 673.7 318.7 671.8 319.0C669.8 319.3 666.6 319.7 664.5 320.0C662.4 320.2 659.4 320.7 657.8 321.0C656.1 321.3 653.3 321.8 651.5 322.0C645.7 322.7 635.3 324.0 631.5 324.5C629.4 324.8 626.1 325.1 624.1 325.2C622.1 325.4 620.2 325.6 619.9 325.8C619.2 326.2 609.0 325.0 606.6 324.2C604.0 323.4 601.5 322.1 600.8 321.3C593.9 313.9 595.2 304.0 606.2 279.8C613.2 264.5 618.8 246.7 621.2 232.0C621.7 229.4 622.2 226.0 622.5 224.5C623.3 219.5 624.3 209.7 625.0 198.5C625.8 186.1 626.4 178.9 627.0 175.8C627.3 174.1 627.8 171.3 628.0 169.5C630.1 152.8 635.5 133.5 639.6 128.4C641.0 126.6 641.4 126.4 647.8 124.5C649.8 123.9 659.9 124.0 667.5 124.7C671.2 125.0 671.2 125.0 673.6 123.0C679.1 118.3 675.3 112.2 660.0 101.3C655.9 98.3 654.1 97.1 647.8 93.4C633.3 84.9 614.1 78.5 593.0 75.1C579.6 72.9 575.4 72.5 574.8 73.4C574.4 74.1 576.1 76.3 580.1 80.4C587.3 87.8 595.0 99.1 600.1 110.0C603.1 116.4 608.0 130.6 608.0 133.0C608.0 133.5 608.2 134.1 608.4 134.2C608.7 134.4 609.0 135.3 609.2 136.4C609.4 137.4 609.7 139.3 610.0 140.5C611.8 149.6 612.3 153.0 613.0 163.0C614.2 178.7 613.5 194.5 611.0 207.5C610.0 212.2 609.5 214.2 607.4 221.8C606.4 225.4 603.2 234.1 601.3 238.8C598.1 246.0 596.9 248.5 594.1 253.5C588.3 263.7 581.8 272.7 572.2 283.4C556.7 300.9 529.8 318.8 508.7 325.7C506.5 326.5 504.3 327.2 503.8 327.5C502.0 328.2 496.4 329.5 489.5 330.8C475.9 333.4 472.5 333.8 462.2 334.5C457.9 334.8 452.6 335.1 450.5 335.3C442.1 335.8 436.5 335.9 431.8 335.5ZM485.2 270.5C489.5 270.0 495.9 268.6 499.2 267.4C504.9 265.4 518.7 257.3 520.4 254.9C520.8 254.4 521.2 254.0 521.5 254.0C522.9 254.0 531.3 244.7 537.2 236.5C539.6 233.2 547.0 220.6 547.0 219.8C547.0 219.7 547.7 218.1 548.5 216.4C558.2 195.5 560.1 160.7 552.8 138.1C552.2 136.1 551.5 134.4 551.3 134.2C551.2 134.0 551.0 133.5 551.0 133.1C551.0 132.2 546.6 123.4 544.4 120.0C539.4 112.2 529.7 104.8 520.2 101.6C513.4 99.2 499.3 99.0 491.5 101.2C481.2 104.0 479.7 104.4 477.4 105.4C472.5 107.6 471.2 112.3 471.0 129.2C471.0 134.7 470.9 139.3 470.7 139.5C470.6 139.7 470.5 148.8 470.5 159.7C470.4 178.0 469.9 196.8 468.5 230.2C468.2 237.4 467.9 246.3 467.7 249.9C467.6 253.6 467.4 256.8 467.2 257.0C466.8 257.7 468.0 266.1 468.8 267.8C470.1 270.9 474.9 271.7 485.2 270.5Z"/><path id="lp-m" d="M376.0 752.0C360.7 749.7 345.9 736.3 341.4 720.5C339.1 712.6 338.9 704.8 339.3 639.4C340.1 475.4 339.5 393.4 337.5 380.8C336.8 376.3 336.9 366.7 337.7 363.6C339.0 358.9 342.8 354.6 346.2 353.8C355.9 351.8 363.3 351.4 369.3 352.8C371.2 353.2 373.4 353.7 374.1 353.8C376.1 354.2 379.4 357.3 380.8 360.2C382.4 363.4 382.8 369.5 382.0 377.5C380.2 397.1 380.0 407.3 380.0 521.8C380.0 645.2 380.3 659.5 383.0 675.5C383.3 677.0 383.7 679.7 384.0 681.5C384.5 684.7 384.7 685.6 386.2 691.2C387.9 697.5 391.8 705.8 395.1 710.2C395.9 711.4 397.5 713.7 398.8 715.4C413.6 735.6 401.0 755.7 376.0 752.0ZM312.5 705.0C304.1 703.3 290.3 692.4 275.4 675.8C264.5 663.6 263.5 657.6 269.8 643.8C272.8 637.1 272.9 636.9 274.2 633.0C277.7 622.7 278.4 616.9 279.0 591.8C279.2 583.2 279.6 573.4 279.8 570.0C280.3 561.4 280.0 560.8 274.2 557.9C271.7 556.8 268.8 555.2 267.7 554.5C258.2 548.5 254.4 547.0 248.7 547.0C246.7 547.0 244.9 547.2 244.7 547.5C242.2 551.7 241.1 585.0 243.0 601.5C244.8 616.9 244.7 627.8 242.8 631.7C237.2 642.7 228.1 641.2 212.0 626.5C209.4 624.2 205.9 621.0 204.3 619.5C199.1 614.8 195.0 609.5 195.0 607.5C195.0 607.0 194.8 606.4 194.6 606.3C193.8 605.8 192.9 597.2 193.2 592.9C193.6 586.5 194.0 583.3 194.5 582.2C194.8 581.7 195.3 579.9 195.7 578.2C196.1 576.6 197.2 572.9 198.2 570.0C200.7 562.2 201.8 558.2 203.0 553.2C204.7 545.8 209.3 522.3 210.5 515.0C210.8 513.2 211.2 511.0 211.5 510.0C211.7 509.0 212.9 503.4 214.0 497.5C216.9 482.4 217.0 482.0 217.5 480.0C217.7 479.0 218.2 476.7 218.5 474.8C218.8 472.8 219.3 470.6 219.5 469.8C219.8 468.9 220.5 466.0 221.0 463.2C221.6 460.5 222.5 456.5 223.0 454.2C223.5 452.0 224.3 448.5 224.8 446.2C227.3 434.1 233.0 410.7 234.2 406.8C234.6 405.6 235.6 402.0 236.5 398.8C237.4 395.5 238.4 391.7 238.8 390.5C239.3 389.3 240.0 386.8 240.5 385.0C243.2 375.1 245.4 369.0 247.0 366.5C247.3 366.1 247.7 365.4 247.8 365.0C248.0 364.6 249.3 362.7 250.6 360.9C254.5 355.5 258.6 353.6 267.0 352.9C281.7 351.8 280.6 351.8 284.5 353.0C290.2 354.8 293.4 358.2 296.7 366.0C297.6 368.2 298.7 373.4 299.5 379.2C299.8 381.7 300.7 387.1 301.3 391.2C304.5 410.6 304.5 410.7 307.2 431.8C307.6 435.0 308.4 441.7 309.0 446.5C309.6 451.3 310.4 457.7 310.8 460.8C311.2 463.8 311.7 468.7 312.0 471.8C312.3 474.8 312.7 478.8 313.0 480.8C313.3 482.7 313.7 486.3 314.0 488.8C314.2 491.2 314.8 496.4 315.2 500.2C317.2 518.2 317.6 521.8 318.1 530.0C318.4 534.8 318.7 539.4 318.8 540.2C318.9 541.1 319.2 544.6 319.5 548.0C319.8 551.4 320.3 556.5 320.5 559.2C321.1 564.7 321.4 568.3 322.0 578.0C322.3 581.4 322.7 586.5 323.0 589.2C323.3 592.0 323.7 597.5 324.0 601.5C324.2 605.5 324.7 611.5 325.0 614.8C330.2 673.4 330.1 689.9 324.2 699.6C321.7 703.7 316.9 706.0 312.5 705.0ZM439.0 698.2C425.0 696.6 414.6 689.4 407.2 676.4C404.9 672.3 396.5 655.2 394.8 651.0C394.0 649.2 393.1 647.1 392.8 646.2C379.6 615.7 385.2 573.3 405.3 552.0C411.4 545.6 420.0 543.1 425.4 546.3C431.6 549.9 433.7 562.0 430.7 576.5C425.3 602.6 428.9 622.5 439.8 627.5C460.5 637.1 475.6 606.8 468.1 570.8C467.3 566.9 464.9 558.7 464.5 558.3C464.2 558.0 464.0 557.4 464.0 557.0C464.0 556.1 460.1 546.3 457.5 540.8C453.7 532.4 451.1 527.4 446.4 519.0C444.5 515.7 439.0 507.9 436.8 505.5C433.5 501.8 428.7 496.2 427.0 494.0C423.1 489.1 408.0 466.9 408.0 466.2C408.0 466.1 407.2 464.8 406.3 463.3C402.0 456.7 398.3 447.7 396.5 439.5C396.2 438.0 395.7 435.9 395.4 434.9C393.3 426.3 394.0 406.8 397.0 395.9C398.6 389.9 399.0 388.6 400.8 384.2C405.8 371.8 415.1 361.2 424.2 357.6C435.9 353.1 458.0 352.0 469.6 355.4C482.9 359.4 493.3 370.8 496.5 385.2C496.8 386.9 497.3 389.0 497.6 390.0C498.4 393.3 498.1 404.1 497.0 408.3C493.7 421.7 484.0 428.0 474.2 423.2C469.9 421.2 467.5 417.8 463.8 408.8C459.2 397.6 454.1 394.3 446.9 397.8C440.5 400.9 438.2 405.6 437.7 415.7C437.1 429.4 440.0 440.5 446.6 449.5C447.9 451.3 449.7 453.8 450.6 455.0C451.5 456.2 456.1 461.8 460.7 467.5C469.7 478.3 472.0 481.0 478.0 488.9C480.1 491.5 482.7 494.9 483.8 496.3C485.8 498.8 492.0 507.8 492.0 508.2C492.0 508.3 492.7 509.5 493.6 510.9C495.1 513.2 500.9 524.5 502.6 528.5C508.8 542.9 513.5 560.6 517.0 582.5C522.3 616.2 515.9 645.8 498.5 668.5C491.7 677.5 477.3 691.0 474.7 691.0C474.5 691.0 473.8 691.4 473.1 691.9C471.2 693.2 463.3 696.3 459.7 697.2C456.7 698.0 442.7 698.6 439.0 698.2ZM548.9 603.5C531.8 597.8 520.5 576.8 514.0 538.5C512.0 526.6 510.5 516.2 510.0 510.2C509.7 507.5 509.3 503.6 509.0 501.5C508.0 494.1 507.8 453.2 508.7 444.0C509.9 431.4 510.4 427.0 511.0 423.8C511.3 422.1 511.7 419.5 512.0 418.0C512.9 412.3 515.7 400.5 517.2 396.5C517.6 395.3 518.0 394.0 518.0 393.6C518.0 393.2 518.5 392.0 519.0 390.9C519.5 389.7 520.0 388.6 520.0 388.3C520.0 386.1 527.8 369.4 531.1 364.2C538.8 352.7 550.4 347.0 566.1 347.0C580.4 347.0 589.9 352.0 597.8 363.8C601.1 368.7 606.4 379.1 607.8 383.7C608.1 384.8 609.1 387.7 610.0 390.0C623.0 425.0 626.0 485.0 616.9 530.2C610.6 561.9 597.5 589.2 584.2 598.5C575.1 604.8 559.5 607.0 548.9 603.5ZM174.8 589.2C169.0 587.8 157.0 577.7 149.6 568.0C148.5 566.5 146.1 563.4 144.4 561.2C142.7 559.0 141.0 556.8 140.7 556.2C134.8 546.8 134.2 544.9 134.7 537.8C134.9 532.9 136.5 526.4 137.5 525.7C137.8 525.6 138.0 525.1 138.0 524.7C138.0 524.4 139.4 521.2 141.1 517.6C142.7 514.1 145.1 509.2 146.3 506.7C149.9 499.0 154.2 487.6 155.7 481.8C158.3 471.4 159.9 464.3 160.4 461.0C162.2 450.3 162.6 447.2 163.0 441.5C164.3 426.1 164.3 423.7 162.8 425.0C161.5 426.0 154.4 441.0 151.0 449.8C149.9 452.8 148.7 455.7 148.5 456.2C148.3 456.8 147.8 458.0 147.5 459.0C147.2 460.0 146.7 461.2 146.5 461.8C146.2 462.3 145.0 466.1 143.7 470.2C136.2 494.2 130.7 501.5 122.8 498.2C118.7 496.5 115.6 490.9 111.0 477.0C105.8 460.9 100.1 446.0 97.2 440.9C96.1 438.8 94.5 433.9 93.0 427.2C91.5 420.7 90.4 417.8 88.9 416.8C86.2 414.9 85.3 418.4 86.5 426.4C86.8 428.2 87.1 430.5 87.2 431.5C87.8 435.4 88.6 438.6 90.7 445.5C91.4 447.8 92.2 450.5 92.5 451.5C92.8 452.5 93.3 453.7 93.5 454.2C93.7 454.8 95.0 458.5 96.2 462.4C99.4 472.2 101.3 477.0 105.3 485.0C109.0 492.3 109.6 493.6 110.5 497.0C113.3 508.2 106.4 518.5 96.9 517.3C85.6 515.8 69.9 494.1 61.7 468.5C60.7 465.3 59.7 462.3 59.5 461.8C59.1 460.8 58.4 457.9 56.7 450.6C56.3 448.8 55.8 446.4 55.5 445.2C55.3 444.1 54.7 440.8 54.3 437.8C53.8 434.7 53.1 430.1 52.7 427.5C51.9 422.2 51.3 418.6 50.5 413.0C50.2 410.9 49.8 408.2 49.5 407.0C49.3 405.8 48.8 403.1 48.5 401.0C46.5 386.9 43.0 373.4 38.2 360.8C36.9 357.1 34.3 349.2 33.4 345.8C33.1 344.6 32.7 343.2 32.4 342.5C31.6 340.1 31.7 328.5 32.6 326.5C36.9 317.4 50.4 316.2 69.0 323.3C88.4 330.7 101.4 344.7 109.7 367.2C110.8 370.0 111.9 372.9 112.2 373.8C112.6 374.6 114.1 378.3 115.5 382.0C118.6 390.2 118.7 390.3 119.7 392.8C120.2 393.9 121.0 396.0 121.5 397.5C123.0 402.0 126.7 410.7 127.2 410.9C127.7 411.1 128.4 408.8 129.5 404.0C129.8 402.5 130.9 398.8 131.8 395.8C140.7 366.1 148.7 353.6 161.5 348.9C165.3 347.6 177.1 347.4 186.0 348.5C203.4 350.7 209.7 360.1 206.0 378.0C204.9 383.2 203.7 391.4 203.3 396.5C203.1 398.3 202.7 401.9 202.5 404.5C202.2 407.1 201.9 411.4 201.7 414.0C201.5 418.4 201.2 421.9 200.0 435.4C199.7 438.3 199.4 442.2 199.2 444.0C199.1 445.8 198.8 448.4 198.5 449.8C198.3 451.1 198.1 453.4 198.0 454.8C198.0 456.1 197.6 459.4 197.2 462.1C196.8 464.7 196.3 469.4 196.0 472.3C195.7 475.3 195.0 481.6 194.5 486.2C193.2 496.1 193.0 498.5 191.5 513.0C188.8 541.3 188.0 551.1 188.0 558.0C188.0 576.1 185.6 585.9 180.8 588.4C179.5 589.0 176.0 589.5 174.8 589.2ZM632.5 554.6C628.0 553.0 626.7 545.6 628.9 534.0C630.6 524.8 631.9 515.3 632.5 507.2C632.8 503.1 633.2 496.6 633.5 492.7C634.7 476.1 633.5 431.5 631.2 406.5C630.7 401.7 630.2 396.0 630.0 393.8C629.8 391.5 629.1 386.9 628.6 383.5C627.5 377.4 627.3 376.3 625.7 369.2C624.1 362.0 623.9 360.1 624.1 355.8C625.0 340.0 641.1 332.1 653.4 341.4C655.8 343.2 661.4 350.1 664.7 355.2C670.4 363.9 670.9 364.8 673.1 368.5C677.4 375.7 680.0 380.3 680.0 380.7C680.0 380.9 680.4 381.7 680.9 382.4C681.9 383.8 688.5 396.8 690.4 401.1C691.0 402.4 692.0 404.6 692.6 405.9C693.2 407.2 694.2 409.9 695.0 412.0C697.8 420.2 699.4 420.9 701.9 415.0C704.3 409.4 704.9 403.0 705.8 377.3C706.1 367.1 706.0 365.7 703.0 355.5C702.4 353.4 701.7 351.2 701.4 350.5C699.2 344.0 700.4 336.5 704.6 331.7C709.1 326.6 716.5 323.7 728.9 322.4C744.3 320.7 748.6 322.1 752.3 329.8C754.3 334.1 754.4 336.4 752.9 345.0C752.4 347.3 751.9 350.7 751.8 352.5C751.3 357.2 747.3 374.9 745.0 382.2C744.5 383.9 743.4 388.0 742.5 391.2C741.6 394.5 740.1 399.8 739.2 402.9C738.3 406.0 737.1 410.2 736.5 412.2C736.0 414.1 735.2 416.8 734.8 418.0C734.4 419.2 733.3 422.3 732.5 424.8C731.6 427.2 730.5 430.1 730.0 431.2C729.5 432.4 729.0 433.8 728.8 434.5C725.3 446.1 709.3 473.2 702.6 478.8C697.2 483.2 691.2 483.6 687.5 479.8C685.4 477.7 682.0 472.3 682.0 471.3C682.0 471.0 681.8 470.5 681.5 470.2C680.9 469.6 679.4 465.7 674.9 452.3C670.0 437.5 667.4 431.0 666.4 431.0C665.7 431.0 665.9 435.4 667.0 443.8C667.5 448.2 668.2 454.6 668.5 458.0C668.8 461.4 669.3 466.8 669.5 470.0C670.1 476.0 671.6 483.7 672.8 486.2C673.1 487.1 673.9 488.9 674.4 490.3C675.0 491.7 676.6 495.1 678.0 497.8C682.7 506.9 682.3 511.6 676.4 519.7C668.4 530.6 659.6 539.9 651.5 546.0C641.3 553.6 636.1 556.0 632.5 554.6ZM570.1 533.0C575.3 529.4 581.7 515.2 584.5 501.2C588.4 480.9 588.9 442.1 585.5 425.2C583.5 415.6 580.9 409.4 576.2 403.2C568.4 392.7 561.6 392.2 556.2 401.8C554.0 405.8 552.7 409.4 550.5 417.8C547.3 429.8 546.3 436.6 544.7 455.2C544.0 464.7 543.9 493.4 544.6 493.8C544.8 493.9 545.0 494.9 545.0 495.9C545.0 501.0 547.6 514.1 550.1 521.4C553.5 531.4 563.8 537.4 570.1 533.0ZM277.2 513.8C278.2 511.2 277.2 486.6 275.4 472.0C275.2 469.6 274.9 466.8 274.8 465.7C274.7 464.6 274.3 462.1 274.1 460.0C273.8 457.9 273.2 453.1 272.8 449.2C270.5 429.3 268.3 427.6 264.6 442.8C263.2 448.2 262.3 451.6 260.9 456.5C259.8 460.4 256.6 475.6 255.9 480.1C255.7 481.7 255.3 484.4 255.0 486.1C254.1 491.4 253.8 502.3 254.5 503.9C255.7 506.9 258.4 508.6 267.0 512.0C269.9 513.1 273.0 514.5 274.0 514.9C276.1 516.0 276.4 515.9 277.2 513.8Z"/></defs>
+  <symbol id="logo" viewBox="0 0 784 765"><g fill="currentColor"><use href="#lp-c"/><use href="#lp-de"/><use href="#lp-m"/></g></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="h-fill" viewBox="0 0 80 72"><path fill="#F3879E" d="M40 69C17 52 4 39 4 23 4 11 12 3 22.5 3 30 3 36.5 7 40 13.5 43.5 7 50 3 57.5 3 68 3 76 11 76 23 76 39 63 52 40 69Z"/><path fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" d="M13 24c.5-6 4-10 9-11"/></symbol>
+</svg>
+
+<header class="site-head" id="top">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="씨더메종 처음으로"><svg viewBox="0 0 784 765" aria-hidden="true"><use href="#logo"/></svg><b>씨더메종</b></a>
+    <nav class="nav" aria-label="주요 메뉴"><a href="#cakes">케이크</a><a href="#story">이름 이야기</a><a href="#pickup">주문과 픽업</a><a href="#visit">오시는 길</a><a class="btn main" href="#cakes">케이크 고르기</a></nav>
+  </div>
+  <nav class="snav" aria-label="섹션 바로가기"><a href="#cakes">케이크</a><a href="#story">이름 이야기</a><a href="#pickup">주문과 픽업</a><a href="#visit">오시는 길</a></nav>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-h">
+    <div class="wrap">
+      <div class="txt">
+        <svg class="heart" viewBox="0 0 784 765" role="img" aria-label="C DE MAISON 하트 로고"><g fill="currentColor"><use class="p-c" href="#lp-c"/><use class="p-de" href="#lp-de"/><use class="p-m" href="#lp-m"/></g></svg>
+        <h1 id="hero-h">드라마에 나온 예쁜 케이크샵 <span class="nw">씨더메종</span></h1>
+        <p class="sub">목동 · 신월동 · 신정동 <span class="nw">주문제작 케이크</span></p>
+        <div class="btns"><a class="btn main" href="#cakes">케이크 고르기</a><a class="btn" href="https://pf.kakao.com/_KGLxns" target="_blank" rel="noopener">카톡 문의</a></div>
+      </div>
+      <figure><img src="cm-hero.webp" alt="분홍 거베라와 장미를 올리고 옆면에 Happy 20th birthday라고 쓴 크림색 케이크" width="1000" height="1250" fetchpriority="high" decoding="async" /></figure>
+    </div>
+  </section>
+
+  <section class="sec white cakes" id="cakes" aria-labelledby="ck-h">
+    <div class="wrap">
+      <div class="top reveal"><h2 class="h2" id="ck-h">어떤 케이크를 찾으세요?</h2><p class="lead">하나씩 천천히 보고, 마음에 들면 <span class="nw">바로 주문서로 가세요.</span></p></div>
+      <div class="groups reveal" role="group" aria-label="케이크 종류"><button type="button" aria-pressed="true"><svg viewBox="0 0 80 72" aria-hidden="true"><path class="hb" d="M40 69C17 52 4 39 4 23 4 11 12 3 22.5 3 30 3 36.5 7 40 13.5 43.5 7 50 3 57.5 3 68 3 76 11 76 23 76 39 63 52 40 69Z"/><path class="hg" d="M13 24c.5-6 4-10 9-11"/></svg>글자와 사진</button><button type="button" aria-pressed="false"><svg viewBox="0 0 80 72" aria-hidden="true"><path class="hb" d="M40 69C17 52 4 39 4 23 4 11 12 3 22.5 3 30 3 36.5 7 40 13.5 43.5 7 50 3 57.5 3 68 3 76 11 76 23 76 39 63 52 40 69Z"/><path class="hg" d="M13 24c.5-6 4-10 9-11"/></svg>꽃과 과일</button><button type="button" aria-pressed="false"><svg viewBox="0 0 80 72" aria-hidden="true"><path class="hb" d="M40 69C17 52 4 39 4 23 4 11 12 3 22.5 3 30 3 36.5 7 40 13.5 43.5 7 50 3 57.5 3 68 3 76 11 76 23 76 39 63 52 40 69Z"/><path class="hg" d="M13 24c.5-6 4-10 9-11"/></svg>모양 케이크</button><button type="button" aria-pressed="false"><svg viewBox="0 0 80 72" aria-hidden="true"><path class="hb" d="M40 69C17 52 4 39 4 23 4 11 12 3 22.5 3 30 3 36.5 7 40 13.5 43.5 7 50 3 57.5 3 68 3 76 11 76 23 76 39 63 52 40 69Z"/><path class="hg" d="M13 24c.5-6 4-10 9-11"/></svg>나눠 먹기</button></div>
+      <div class="names" role="group" aria-label="케이크 이름"><ul><li><button type="button" aria-pressed="true"><span>레터링케이크</span></button></li><li><button type="button" aria-pressed="false"><span>알파벳케이크</span></button></li><li><button type="button" aria-pressed="false"><span>포토브라우니</span></button></li><li><button type="button" aria-pressed="false"><span>포토케이크</span></button></li></ul><ul hidden><li><button type="button" aria-pressed="false"><span>생화케이크</span></button></li><li><button type="button" aria-pressed="false"><span>생화 고블렛 · 컵르페</span></button></li><li><button type="button" aria-pressed="false"><span>윔지코어 생과일케이크</span></button></li><li><button type="button" aria-pressed="false"><span>슈가 리본케이크</span></button></li></ul><ul hidden><li><button type="button" aria-pressed="false"><span>입체케이크</span></button></li><li><button type="button" aria-pressed="false"><span>피규어케이크</span></button></li><li><button type="button" aria-pressed="false"><span>보울케이크</span></button></li><li><button type="button" aria-pressed="false"><span>골드바케이크</span></button></li></ul><ul hidden><li><button type="button" aria-pressed="false"><span>바스크치즈케이크</span></button></li><li><button type="button" aria-pressed="false"><span>롤케이크</span></button></li><li><button type="button" aria-pressed="false"><span>미러플레이트</span></button></li><li><button type="button" aria-pressed="false"><span>디저트 케이크</span></button></li></ul></div>
+      <article class="cake"><img src="cm-lettering.webp" alt="흰 리본을 두르고 옆면에 Happily ever after라고 쓴 크림색 케이크" width="880" height="1100" loading="lazy" decoding="async" /><div><h3>레터링케이크</h3><p class="desc">시트부터 크림까지 매장에서 직접 만들며, 좋은 재료를 사용해 정성껏 제작합니다.</p><ul class="notes"><li>디자인 케이크 사진을 첨부하고 원하는 옵션을 선택해주세요.</li><li>모든 케이크는 숙성을 위해 전일 제작되며, 상황에 따라 당일 제작될 수 있습니다.</li><li>픽업 후 당일 섭취를 권장드립니다.</li></ul><div class="btns"><a class="btn main" href="https://app.ddtalk.co/p/cdemaison/f/z57WCk5BNE4fJyGJFhbY" target="_blank" rel="noopener" aria-label="레터링케이크 주문하기 (똑톡 주문서)">이 케이크 주문하기</a></div></div></article>
+      <article class="cake"><div class="stk" aria-hidden="true"><div><svg viewBox="0 0 80 72"><use href="#h-fill"/></svg><b>알파벳<br />케이크</b></div></div><div><h3>알파벳케이크</h3><p class="desc">한 글자씩 디자인해 완성하는 생일·파티·행사를 위한 특별하고 사랑스러운 케이크</p><ul class="notes"><li>컬러는 최대 3가지까지 선택 가능하며, 3가지 초과 시 추가금이 발생합니다.</li><li>문구는 최대 18자까지 가능하며, 디자인에 따라 상담 후 안내드립니다.</li><li>전용 케이스 포함 가격입니다.</li></ul><div class="btns"><a class="btn main" href="https://app.ddtalk.co/p/cdemaison/f/jKGaDUyVOmq6UXLGXMgO" target="_blank" rel="noopener" aria-label="알파벳케이크 주문하기 (똑톡 주문서)">이 케이크 주문하기</a></div></div></article>
+      <article class="cake"><img src="cm-photobrownie.webp" alt="네잎클로버와 Good Luck 그림을 올리고 흰 크림을 두른 네모난 브라우니" width="880" height="1100" loading="lazy" decoding="async" /><div><h3>포토브라우니</h3><p class="desc">우리만의 순간을 담은 특별한 케이크, 포토브라우니</p><ul class="notes"><li>포토브라우니는 초코브라우니로 맛은 고정제작됩니다.</li><li>식용 전용 프린터로 출력되므로 고화질 원본을 보내주세요.</li><li>사진은 가로 6cm × 세로 13cm로 직접 편집해 보내주세요.</li></ul><div class="btns"><a class="btn main" href="https://app.ddtalk.co/p/cdemaison/f/49zSgmrc4Ye6Z1banebw" target="_blank" rel="noopener" aria-label="포토브라우니 주문하기 (똑톡 주문서)">이 케이크 주문하기</a></div></div></article>
+      <article class="cake"><div class="stk" aria-hidden="true"><div><svg viewBox="0 0 80 72"><use href="#h-fill"/></svg><b>포토<br />케이크</b></div></div><div><h3>포토케이크</h3><p class="desc">보내주신 사진을 그대로 식용지에 식용잉크로 출력하므로 고화질 사진을 보내주세요.</p><ul class="notes"><li>인물 사진은 누끼 작업 후 보내주시면 더욱 깔끔하게 제작됩니다.</li><li>원본과 차이가 있을 수 있으며, 별도 시안은 제공되지 않습니다.</li><li>포토케이크는 식용 종이 사전 발주 및 사진 편집으로 인해 예약 확정 후 예약금 환불이 불가합니다.</li></ul><div class="btns"><a class="btn main" href="https://app.ddtalk.co/p/cdemaison/f/uaznPTGwVfjBqMntAJ2P" target="_blank" rel="noopener" aria-label="포토케이크 주문하기 (똑톡 주문서)">이 케이크 주문하기</a></div></div></article>
+      <article class="cake"><img src="cm-flower.webp" alt="장미와 거베라, 분홍 꽃잎으로 장식한 주름 무늬 크림 케이크" width="880" height="1100" loading="lazy" decoding="async" /><div><h3>생화케이크</h3><p class="desc">케이크에는 생화만 사용하며, 꽃은 한 송이씩 소독 후 장식합니다.</p><ul class="notes"><li>생화는 식용이 아니므로 반드시 제거 후 드셔주세요.</li><li>꽃은 시즌과 수급에 따라 종류가 달라질 수 있으며, 원하시는 색감과 분위기에 최대한 맞춰 제작합니다.</li><li>픽업 후 빠른 냉장보관 및 당일 섭취를 권장드립니다. (냉동보관X)</li></ul><div class="btns"><a class="btn main" href="https://app.ddtalk.co/p/cdemaison/f/n8HnPkBnJKslzlIk9RnN" target="_blank" rel="noopener" aria-label="생화케이크 주문하기 (똑톡 주문서)">이 케이크 주문하기</a></div></div></article>
+      <article class="cake"><img src="cm-goblet.webp" alt="분홍 라넌큘러스를 가득 꽂은 고블렛 컵 케이크" width="880" height="1100" loading="lazy" decoding="async" /><div><h3>생화 고블렛 · 컵르페</h3><p class="desc">재사용 가능한 고블렛 컵에 담아드립니다.</p><ul class="notes"><li>바닐라 : 바닐라 시트 + 라즈베리 콩포트 + 우유생크림</li><li>초코 : 초코 시트 + 라즈베리 콩포트 + 우유생크림 (+3,000원)</li><li>생화 와인잔케이크의 경우 꽃이 시들 수 있어 냉동보관은 불가합니다.</li></ul><div class="btns"><a class="btn main" href="https://app.ddtalk.co/p/cdemaison/f/tQUt7CZ6xwDEUB8pSKsh" target="_blank" rel="noopener" aria-label="생화 고블렛 · 컵르페 주문하기 (똑톡 주문서)">이 케이크 주문하기</a></div></div></article>
+      <article class="cake"><img src="cm-fruit.webp" alt="멜론과 청포도를 올린 리본 모양 과일 케이크" width="880" height="1100" loading="lazy" decoding="async" /><div><h3>윔지코어 생과일케이크</h3><p class="desc">동물성 생크림에 요거트를 더한 산뜻한 요거트 생크림</p><ul class="notes"><li>과일 준비를 위해 최소 3일 전 예약해주세요.</li><li>과일 알레르기가 있으신 경우 일반 레터링 케이크를 추천드립니다.</li><li>픽업 후 2~3일 이내 섭취를 권장드립니다.</li></ul><div class="btns"><a class="btn main" href="https://app.ddtalk.co/p/cdemaison/f/Mn39yuJPtY8HDUJsJYub" target="_blank" rel="noopener" aria-label="윔지코어 생과일케이크 주문하기 (똑톡 주문서)">이 케이크 주문하기</a></div></div></article>
+      <article class="cake"><img src="cm-ribbon.webp" alt="커다란 검정 리본을 올린 분홍 케이크" width="880" height="1100" loading="lazy" decoding="async" /><div><h3>슈가 리본케이크</h3><p class="desc">슈가 리본 케이크는 식용으로 드셔도됩니다^ㅡ^</p><ul class="notes"><li>프리미엄 동물성 생크림, 글라스랜드 버터, HACCP 인증 계란, 필라델피아 크림치즈 등 엄선한 좋은 재료를 사용해 수제 케이크와 디저트를 만듭니다.</li><li>디자인 케이크 사진을 첨부하고 원하는 옵션을 선택해주세요.</li><li>픽업후 당일섭취 권장드립니다.</li></ul><div class="btns"><a class="btn main" href="https://app.ddtalk.co/p/cdemaison/f/vHrY5ijm3c6imh5x09Bj" target="_blank" rel="noopener" aria-label="슈가 리본케이크 주문하기 (똑톡 주문서)">이 케이크 주문하기</a></div></div></article>
+      <article class="cake"><img src="cm-shape.webp" alt="분홍 고깔모자와 리본을 하고 날개를 단 갈색 곰 모양 케이크" width="880" height="1100" loading="lazy" decoding="async" /><div><h3>입체케이크</h3><p class="desc">좋아하는 모양을 입체로 만드는 케이크</p><ul class="notes"><li>입체케이크는 높이가 높아 충격·흔들림에 매우 취약합니다. 조심히 이동해주세요.</li><li>파손 위험이 있어 직접 픽업을 권장하며, 퀵 이용 시 자동차 퀵을 권장합니다.</li><li>짙은 색 글씨·스프링클은 시간에 따라 번짐이 생길 수 있습니다.</li></ul><div class="btns"><a class="btn main" href="https://app.ddtalk.co/p/cdemaison/f/tsXbU25YCwswNnj360UC" target="_blank" rel="noopener" aria-label="입체케이크 주문하기 (똑톡 주문서)">이 케이크 주문하기</a></div></div></article>
+      <article class="cake"><img src="cm-figure.webp" alt="당근밭에서 일하는 농부 피규어를 올린 초록 케이크" width="880" height="1100" loading="lazy" decoding="async" /><div><h3>피규어케이크</h3><p class="desc">피규어는 꼼꼼히 세척 후 올려드립니다.</p><ul class="notes"><li>피규어는 픽업 3일 전까지 매장에 도착하도록 준비해주세요.</li><li>피규어 지참 여부에 따라 금액이 달라지므로 요청사항 또는 채팅으로 꼭 알려주세요.</li><li>대리구매가 필요한 경우 추가 비용이 발생합니다.</li></ul><div class="btns"><a class="btn main" href="https://app.ddtalk.co/p/cdemaison/f/lSRIYsL7GEexn628QOR9" target="_blank" rel="noopener" aria-label="피규어케이크 주문하기 (똑톡 주문서)">이 케이크 주문하기</a></div></div></article>
+      <article class="cake"><img src="cm-bowl.webp" alt="은색 보울에 담고 노란 꽃을 두른 강아지 모양 케이크" width="880" height="1100" loading="lazy" decoding="async" /><div><h3>보울케이크</h3><p class="desc">한손에 들어오는 귀여운 보울케이크</p><ul class="notes"><li>바닐라 시트 + 크림치즈로 제작되며, 보울은 재사용 가능합니다.</li><li>생화는 식용이 아니므로 반드시 제거 후 드셔주세요.</li><li>고정을 위한 중앙꼬지는 제거 후 드셔주세요.</li><li>픽업 후 2일 이내 섭취를 권장합니다.</li></ul><div class="btns"><a class="btn main" href="https://app.ddtalk.co/p/cdemaison/f/Ls7JS3x53rLFEA8Dy2F7" target="_blank" rel="noopener" aria-label="보울케이크 주문하기 (똑톡 주문서)">이 케이크 주문하기</a></div></div></article>
+      <article class="cake"><img src="cm-goldbar.webp" alt="골드바와 금색 동전 초콜릿, 숫자 60을 올린 케이크" width="880" height="1100" loading="lazy" decoding="async" /><div><h3>골드바케이크</h3><p class="desc">골드바와 골드코인 초콜릿으로 풍성하게 제작해드립니다.</p><ul class="notes"><li>토퍼·옆문구·숫자초 포함, 반투명 박스로 업그레이드!</li><li>기본 2호 사이즈로 제작되며, 작은 사이즈는 제작이 어렵습니다.</li><li>픽업 후 당일 섭취를 권장드립니다.</li></ul><div class="btns"><a class="btn main" href="https://app.ddtalk.co/p/cdemaison/f/0bEdXzqQz35zNMVWTMfT" target="_blank" rel="noopener" aria-label="골드바케이크 주문하기 (똑톡 주문서)">이 케이크 주문하기</a></div></div></article>
+      <article class="cake"><img src="cm-basque.webp" alt="our one year라고 쓴 하트 모양 바스크 치즈케이크" width="880" height="1100" loading="lazy" decoding="async" /><div><h3>바스크치즈케이크</h3><p class="desc">씨더메종을 대표하는 시그니처 메뉴입니다.</p><ul class="notes"><li>스페인 정통 방식으로 구워낸 글루텐 프리 바스크 치즈케이크로, 겉은 꾸덕하고 속은 촉촉·부드러우며 진한 치즈 풍미를 느낄 수 있습니다.</li><li>보존료와 방부제를 넣지 않고 정성껏 구워냅니다.</li></ul><div class="btns"><a class="btn main" href="https://app.ddtalk.co/p/cdemaison/f/NqAOmarbVaNBBn0lBgok" target="_blank" rel="noopener" aria-label="바스크치즈케이크 주문하기 (똑톡 주문서)">이 케이크 주문하기</a></div></div></article>
+      <article class="cake"><img src="cm-roll.webp" alt="분홍 거베라와 데이지를 올리고 Bride to be라고 쓴 크림색 케이크" width="880" height="1100" loading="lazy" decoding="async" /><div><h3>롤케이크</h3><p class="desc">제누와즈부터 크림까지 매장에서 직접 만들며, 좋은 재료를 사용해 정성껏 제작합니다.</p><ul class="notes"><li>디자인 케이크 사진을 첨부하고 원하는 옵션을 선택해주세요.</li><li>모든 케이크는 숙성을 위해 전일 제작되며, 상황에 따라 당일 제작될 수 있습니다.</li><li>픽업 후 당일 섭취를 권장드립니다.</li></ul><div class="btns"><a class="btn main" href="https://app.ddtalk.co/p/cdemaison/f/MyTiF1n3oqYLRCv5S54g" target="_blank" rel="noopener" aria-label="롤케이크 주문하기 (똑톡 주문서)">이 케이크 주문하기</a></div></div></article>
+      <article class="cake"><img src="cm-mirror.webp" alt="거울 판 위에 알파벳을 하나씩 쓴 작은 브라우니 케이크들" width="880" height="1100" loading="lazy" decoding="async" /><div><h3>미러플레이트</h3><p class="desc">케이크 사진 찍을 때 거울에 비친 예쁜 모습도 같이 담아보세요!</p><ul class="notes"><li>케이크 맛 : 초코 브라우니 + 크림치즈</li><li>4구와 8구로 나뉘어져 있기에 여러명이 나눠드시기 좋습니다.</li><li>2일 이내 섭취를 권장드립니다.</li></ul><div class="btns"><a class="btn main" href="https://app.ddtalk.co/p/cdemaison/f/mpaw1hLZFGZ1kOWfDeaA" target="_blank" rel="noopener" aria-label="미러플레이트 주문하기 (똑톡 주문서)">이 케이크 주문하기</a></div></div></article>
+      <article class="cake"><img src="cm-dessert.webp" alt="고깔모자를 쓴 곰 모양 마들렌 네 개와 별 초를 꽂은 작은 케이크" width="880" height="1100" loading="lazy" decoding="async" /><div><h3>디저트 케이크</h3><p class="desc">곰들렌, 컵케이크, 머핀, 브라우니, 구겔호프 등</p><ul class="notes"><li>디자인 케이크 사진을 첨부하고 원하는 옵션을 선택해주세요.</li><li>모든 케이크는 숙성을 위해 전일 제작되며, 상황에 따라 당일 제작될 수 있습니다.</li><li>픽업 후 당일 섭취를 권장드립니다.</li></ul><div class="btns"><a class="btn main" href="https://app.ddtalk.co/p/cdemaison/f/5CLIBmooHTPEX2U6XjLR" target="_blank" rel="noopener" aria-label="디저트 케이크 주문하기 (똑톡 주문서)">이 케이크 주문하기</a></div></div></article>
+      <div class="turn"><button type="button" class="prev" aria-label="이전 케이크"><svg aria-hidden="true"><use href="#i-next"/></svg></button><output id="cnum" aria-live="polite">1 / 16</output><button type="button" class="nxt" aria-label="다음 케이크"><svg aria-hidden="true"><use href="#i-next"/></svg></button></div>
+    </div>
+  </section>
+
+  <section class="sec story" id="story" aria-labelledby="st-h">
+    <div class="wrap">
+      <div class="name-g">
+        <svg class="heart reveal" id="nheart" viewBox="0 0 784 765" aria-hidden="true"><g fill="currentColor"><use class="p-c" href="#lp-c"/><use class="p-de" href="#lp-de"/><use class="p-m" href="#lp-m"/></g></svg>
+        <div class="reveal">
+          <h2 class="h2" id="st-h">세 조각이 모여 하트</h2>
+          <ul class="mean">
+            <li><button type="button" data-p="c"><b>C</b><span>Coffee와 Cake</span></button></li>
+            <li><button type="button" data-p="de"><b>DE</b><span>Dessert</span></button></li>
+            <li><button type="button" data-p="m"><b>MAISON</b><span>집</span></button></li>
+          </ul>
+          <p class="say">씨더메종은 자매가 함께 운영합니다! 엄선한 좋은 재료만을 고집해 집에서 만든 것처럼 정성을 담은 케이크와 디저트 그리고 커피를 준비합니다.</p>
+        </div>
+      </div>
+      <div class="prof reveal">
+        <h3>PROFILE</h3>
+        <ul><li>특허 및 상표등록 완료</li><li>국가공인 제과기능사 제빵기능사</li><li>바리스타 KFSI 1급</li><li>EUCA Expert</li><li>KTDA 커스텀풍선아트 마스터</li><li>한국조리사관학교 제과 제빵기능사 과정 수료</li><li>디저트 바리스타 케이크 데코레이션 과정 수료</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec white" id="pickup" aria-labelledby="pk-h">
+    <div class="wrap">
+      <div class="reveal"><h2 class="h2" id="pk-h">주문과 픽업</h2><p class="lead">당일 예약 가능 · 무인픽업 가능</p></div>
+      <ol class="steps reveal">
+        <li><div class="n"><svg viewBox="0 0 80 72" aria-hidden="true"><use href="#h-fill"/></svg><b>1</b></div><div><h3>케이크 고르기</h3><p>「이 케이크 주문하기」를 누르면 <span class="nw">바로 주문서가 열려요.</span></p></div></li>
+        <li><div class="n"><svg viewBox="0 0 80 72" aria-hidden="true"><use href="#h-fill"/></svg><b>2</b></div><div><h3>날짜와 옵션 선택</h3><p>디자인 케이크 사진첨부 + 원하는 옵션선택! 확인 후 디자인 추가금을 포함한 최종 금액을 안내드립니다.</p></div></li>
+        <li><div class="n"><svg viewBox="0 0 80 72" aria-hidden="true"><use href="#h-fill"/></svg><b>3</b></div><div><h3>입금하면 예약 확정</h3><p>예약은 입금 순으로 확정되며, 1시간 내 미입금시 자동 취소됩니다.</p></div></li>
+      </ol>
+      <div class="pick">
+        <div class="reveal">
+          <h3>픽업 시간</h3>
+          <dl class="rows">
+            <div><dt>평일</dt><dd><span class="nw">09:00 - 18:00</span> 대면 픽업<small>그 외 시간은 무인 픽업</small></dd></div>
+            <div><dt>토요일</dt><dd><span class="nw">09:00 - 12:00</span> 대면 픽업<small>오후는 무인 픽업</small></dd></div>
+            <div><dt>일요일</dt><dd>휴무<small>무인 픽업은 가능하지만 당일 예약은 불가합니다.</small></dd></div>
+            <div><dt>공휴일</dt><dd>무인 픽업 가능</dd></div>
+          </dl>
+        </div>
+        <div class="reveal">
+          <h3>가져가실 때</h3>
+          <ul class="care">
+            <li>보냉백 사용 시 대중교통 약 30분, 자차 1시간 이내 이동을 권장합니다.</li>
+            <li>보냉백 없이 이동 시 도착 즉시 냉장보관해주세요.</li>
+            <li>매장을 떠난 후 발생한 케이크의 변형·파손 및 보관상의 문제는 책임지기 어렵습니다. 퀵배송은 자동차 퀵 이용을 권장드립니다.</li>
+            <li>무인 픽업하실 때는 카카오채널로 연락주세요!</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec visit" id="visit" aria-labelledby="vi-h">
+    <div class="wrap">
+      <h2 class="h2 reveal" id="vi-h">오시는 길</h2>
+      <div class="grid">
+        <div class="reveal">
+          <dl class="rows">
+            <div><dt>주소</dt><dd>서울 양천구 남부순환로83길 17<small>목동센트럴아이파크위브 <span class="nw">1단지상가 5호실</span></small></dd></div>
+            <div><dt>찾기</dt><dd>CU 맞은편 상가 쪽으로 오세요<small>네이버지도·티맵에서 「씨더메종」 검색</small></dd></div>
+            <div><dt>전화</dt><dd><a href="tel:050714298965">0507-1429-8965</a></dd></div>
+          </dl>
+          <div class="btns"><a class="btn main" href="https://map.naver.com/p/entry/place/1534589671" target="_blank" rel="noopener">네이버 지도</a><a class="btn" href="https://pf.kakao.com/_KGLxns" target="_blank" rel="noopener">카톡 문의</a></div>
+        </div>
+        <iframe class="mapframe reveal" src="https://www.google.com/maps?q=%EC%84%9C%EC%9A%B8%20%EC%96%91%EC%B2%9C%EA%B5%AC%20%EB%82%A8%EB%B6%80%EC%88%9C%ED%99%98%EB%A1%9C83%EA%B8%B8%2017&amp;z=17&amp;output=embed" title="씨더메종 위치 지도 · 서울 양천구 남부순환로83길 17" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <svg viewBox="0 0 784 765" aria-hidden="true"><use href="#logo"/></svg>
+    <p>씨더메종 · 서울 양천구 남부순환로83길 17 <span class="nw">1단지상가 5호실</span><br /><a href="tel:050714298965">0507-1429-8965</a></p>
+    <p class="links"><a href="https://app.ddtalk.co/p/cdemaison" target="_blank" rel="noopener">전체 주문서</a><a href="https://pf.kakao.com/_KGLxns" target="_blank" rel="noopener">카카오채널</a><a href="https://www.instagram.com/c.de.maison/" target="_blank" rel="noopener">인스타그램</a><a href="https://blog.naver.com/gangjamae" target="_blank" rel="noopener">블로그</a></p>
+    <p>© C DE MAISON</p>
+  </div>
+</footer>
+
+<nav class="quick" aria-label="빠른 메뉴"><a href="#cakes">케이크 고르기</a><a href="https://pf.kakao.com/_KGLxns" target="_blank" rel="noopener">카톡 문의</a><a href="tel:050714298965">전화</a></nav>
+
+<script>
+(function(){
+  var all=function(s,r){ return [].slice.call((r||document).querySelectorAll(s)); };
+  var items=all('.reveal'), show=function(el){ el.classList.add('is-in'); };
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ show(e.target); io.unobserve(e.target); } }); }, {threshold:.02});
+    items.forEach(function(el){ io.observe(el); });
+  } else { items.forEach(show); }
+  var catchUp=function(){ items.forEach(function(el){ if(el.getBoundingClientRect().top < window.innerHeight){ show(el); } }); };
+  setTimeout(function(){ if(document.visibilityState==='hidden'){ items.forEach(show); } else { catchUp(); } }, 1600);
+  var tk=false;
+  window.addEventListener('scroll',function(){ if(tk) return; tk=true; requestAnimationFrame(function(){ tk=false; catchUp(); }); },{passive:true});
+
+  /* 케이크 고르기 — 한 번에 하나만 */
+  var cakes=all('.cake'), gb=all('.groups button'), nl=all('.names ul'), nb=all('.names button'), num=document.getElementById('cnum'), cur=0;
+  function pick(i){
+    cur=(i+cakes.length)%cakes.length;
+    var g=Math.floor(cur/4);
+    cakes.forEach(function(c,k){ c.hidden=(k!==cur); });
+    gb.forEach(function(b,k){ b.setAttribute('aria-pressed', k===g ? 'true' : 'false'); });
+    nl.forEach(function(u,k){ u.hidden=(k!==g); });
+    nb.forEach(function(b,k){ b.setAttribute('aria-pressed', k===cur ? 'true' : 'false'); });
+    num.textContent=(cur+1)+' / '+cakes.length;
+    [1,-1].forEach(function(d){ var im=cakes[(cur+d+cakes.length)%cakes.length].querySelector('img'); if(im && started){ im.loading='eager'; } });
+  }
+  var started=false;
+  gb.forEach(function(b,k){ b.addEventListener('click',function(){ started=true; pick(k*4); }); });
+  nb.forEach(function(b,k){ b.addEventListener('click',function(){ started=true; pick(k); }); });
+  function turn(d){
+    started=true; pick(cur+d);
+    var top=document.querySelector('.names').getBoundingClientRect().top, h=document.querySelector('.site-head').getBoundingClientRect().height;
+    if(top<h){ window.scrollBy(0, top-h-12); } /* 휴대폰: 아래 화살표를 눌러도 새 케이크 사진부터 보이게 */
+  }
+  document.querySelector('.turn .prev').addEventListener('click',function(){ turn(-1); });
+  document.querySelector('.turn .nxt').addEventListener('click',function(){ turn(1); });
+  pick(0);
+
+  /* 이름 이야기 — C → DE → MAISON → 하트 전체. 누르거나 올리면 그 조각에서 멈춤 */
+  var nh=document.getElementById('nheart'), seq=['c','de','m',''], s=0, held=false;
+  var on=function(p){ if(p){ nh.setAttribute('data-on',p); } else { nh.removeAttribute('data-on'); } };
+  all('.mean button').forEach(function(b){ var p=b.getAttribute('data-p'); ['click','mouseenter','focus'].forEach(function(ev){ b.addEventListener(ev,function(){ held=true; on(p); }); }); b.addEventListener('mouseleave',function(){ held=false; s=3; on(''); }); b.addEventListener('blur',function(){ held=false; s=3; on(''); }); });
+  setInterval(function(){ if(held) return; var r=nh.getBoundingClientRect(); if(r.bottom<0 || r.top>window.innerHeight*.8) return; on(seq[s]); s=(s+1)%seq.length; }, 1900);
+
+  /* 앵커 이동(R-25) */
+  document.addEventListener('click',function(e){
+    var a=e.target.closest ? e.target.closest('a[href^="#"]') : null; if(!a) return;
+    var id=a.getAttribute('href'); if(id.length<2) return;
+    var el=document.querySelector(id); if(!el) return;
+    e.preventDefault(); show(el);
+    var off=document.querySelector('.site-head').getBoundingClientRect().height;
+    var y0=window.pageYOffset, y1=(id==='#top') ? 0 : Math.max(0, el.getBoundingClientRect().top+y0-off);
+    var dur=650, s0=null, done=false;
+    function ease(p){ return p<.5 ? 4*p*p*p : 1-Math.pow(-2*p+2,3)/2; }
+    function stop(){ done=true; window.removeEventListener('wheel',stop); window.removeEventListener('touchstart',stop); }
+    function finish(){ stop(); if(id!=='#top'){ if(!el.hasAttribute('tabindex')){ el.setAttribute('tabindex','-1'); } el.focus({preventScroll:true}); } }
+    window.addEventListener('wheel',stop,{passive:true}); window.addEventListener('touchstart',stop,{passive:true});
+    function step(ts){ if(done) return; if(s0===null) s0=ts; var p=Math.min((ts-s0)/dur,1); window.scrollTo(0, y0+(y1-y0)*ease(p)); if(p<1){ requestAnimationFrame(step); } else { finish(); } }
+    requestAnimationFrame(step);
+    setTimeout(function(){ if(!done){ window.scrollTo(0,y1); finish(); } }, dur+300);
+    if(history.pushState){ history.pushState(null,'',id); }
+  });
+})();
+</script>
+</body>
+</html>
